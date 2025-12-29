@@ -13,91 +13,98 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            background: #1a1a1a;
-            color: white;
-            padding: 20px;
+            background: #f5f5f5;
+            padding: 40px 20px;
+            color: #333;
         }
 
         .container {
-            max-width: 600px;
+            max-width: 1200px;
             margin: 0 auto;
         }
 
         h1 {
-            text-align: center;
-            font-size: 1.8em;
-            margin-bottom: 20px;
+            font-size: 2em;
+            margin-bottom: 30px;
         }
 
-        .form-card {
-            background: #2a2a2a;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 20px;
+        .controls {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
         }
 
-        select {
-            width: 100%;
-            padding: 10px;
-            margin-bottom: 12px;
-            font-size: 0.95em;
-            border: 1px solid #444;
-            border-radius: 6px;
-            background: #333;
-            color: white;
-        }
-
-        .electives-box {
-            display: none;
-            background: #333;
+        .controls select {
+            flex: 1;
             padding: 12px;
-            border-radius: 6px;
-            margin-bottom: 12px;
-            max-height: 200px;
-            overflow-y: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1em;
+            background: white;
         }
 
-        .electives-box.active {
+        .electives-section {
+            display: none;
+            margin-bottom: 30px;
+        }
+
+        .electives-section.active {
             display: block;
         }
 
-        .electives-box h4 {
-            margin-bottom: 8px;
-            font-size: 0.9em;
-            color: #667eea;
+        .electives-section h3 {
+            margin-bottom: 15px;
+            font-size: 1.1em;
         }
 
-        .checkbox-item {
-            padding: 6px;
-            margin-bottom: 4px;
-            font-size: 0.85em;
+        .electives-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 10px;
         }
 
-        .checkbox-item input {
-            margin-right: 8px;
-        }
-
-        button {
-            width: 100%;
-            background: #4ade80;
-            color: #1a1a1a;
-            border: none;
+        .elective-item {
+            background: white;
             padding: 12px;
-            font-size: 1em;
-            font-weight: 600;
-            border-radius: 6px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
             cursor: pointer;
         }
 
-        button:disabled {
+        .elective-item:hover {
+            border-color: #999;
+        }
+
+        .elective-item input {
+            margin-right: 8px;
+        }
+
+        .elective-item label {
+            cursor: pointer;
+        }
+
+        button {
+            padding: 12px 24px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1em;
+            cursor: pointer;
+            margin-bottom: 30px;
+        }
+
+        button:hover:not(:disabled) {
             background: #555;
+        }
+
+        button:disabled {
+            background: #ccc;
             cursor: not-allowed;
         }
 
         .output-section {
             display: none;
-            text-align: center;
-            margin-top: 20px;
         }
 
         .output-section.active {
@@ -106,41 +113,41 @@
 
         #canvas {
             max-width: 100%;
-            border-radius: 8px;
-            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 15px;
         }
 
-        .download-btn {
-            background: #818cf8;
-            margin-top: 10px;
+        @media (max-width: 768px) {
+            .controls {
+                flex-direction: column;
+            }
         }
     </style>
-    <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
     <div class="container">
-        <h1>📚 Timetable Generator</h1>
+        <h1>Timetable Generator</h1>
 
-        <div class="form-card">
+        <div class="controls">
             <select id="branch">
                 <option value="">Loading...</option>
             </select>
-
             <select id="batch" disabled>
                 <option value="">Select branch first</option>
             </select>
-
-            <div class="electives-box" id="electivesBox">
-                <h4>Select Your Electives</h4>
-                <div id="electivesList"></div>
-            </div>
-
-            <button id="generateBtn" disabled>Generate Timetable</button>
         </div>
+
+        <div class="electives-section" id="electivesSection">
+            <h3>Select Your Electives</h3>
+            <div class="electives-grid" id="electivesGrid"></div>
+        </div>
+
+        <button id="generateBtn" disabled>Generate Timetable</button>
 
         <div class="output-section" id="outputSection">
             <canvas id="canvas"></canvas>
-            <button class="download-btn" onclick="downloadTimetable()">Download</button>
+            <button onclick="downloadTimetable()">Download</button>
         </div>
     </div>
 
@@ -156,6 +163,41 @@
             'I': '#22d3ee', 'J': '#a78bfa', 'K': '#f472b6', 'L': '#fbbf24',
             'LAB': '#eab308'
         };
+        
+        // Function to create abbreviations
+        function abbreviate(text, maxLength = 15) {
+            if (!text || text.length <= maxLength) return text;
+            
+            // Common filler words to skip
+            const fillers = ['of', 'to', 'and', 'the', 'in', 'for', 'with', 'a', 'an', 'introduction'];
+            
+            // Split by spaces
+            const words = text.toLowerCase().split(' ');
+            
+            // Filter out filler words and get important words
+            const importantWords = words.filter(w => !fillers.includes(w));
+            
+            if (importantWords.length > 0) {
+                // Take the last important word (usually the main subject)
+                const mainWord = importantWords[importantWords.length - 1];
+                // Capitalize first letter
+                return mainWord.charAt(0).toUpperCase() + mainWord.slice(1);
+            }
+            
+            // Fallback: just truncate
+            return text.substring(0, maxLength) + '...';
+        }
+        
+        function abbreviateRoom(room) {
+            if (!room || room.length <= 12) return room;
+            
+            // Split by comma and take first room
+            if (room.includes(',')) {
+                return room.split(',')[0].trim() + '...';
+            }
+            
+            return room.substring(0, 12) + '...';
+        }
 
         let branchesIndex = null;
         let currentBranchData = null;
@@ -214,7 +256,7 @@
 
         document.getElementById('batch').addEventListener('change', function() {
             const batchName = this.value;
-            document.getElementById('electivesBox').classList.remove('active');
+            document.getElementById('electivesSection').classList.remove('active');
             
             if (!batchName || !currentBranchData) {
                 document.getElementById('generateBtn').disabled = true;
@@ -225,6 +267,9 @@
             const batchData = currentBranchData[branchName][batchName];
             allSubjects = batchData.subjects;
             timetable = batchData.timetable;
+            
+            console.log('All subjects:', allSubjects);
+            console.log('Timetable:', timetable);
             
             const electiveSubjects = allSubjects.filter(s => 
                 s.type === 'HU' || s.type === 'DE' || s.type === 'OE' || s.type === 'HS'
@@ -238,13 +283,13 @@
         });
 
         function showElectives(electives) {
-            const list = document.getElementById('electivesList');
-            list.innerHTML = '';
+            const grid = document.getElementById('electivesGrid');
+            grid.innerHTML = '';
             selectedElectives.clear();
             
             electives.forEach((subject, idx) => {
-                const div = document.createElement('div');
-                div.className = 'checkbox-item';
+                const item = document.createElement('div');
+                item.className = 'elective-item';
                 
                 const checkbox = document.createElement('input');
                 checkbox.type = 'checkbox';
@@ -256,17 +301,24 @@
                 label.htmlFor = `elec-${idx}`;
                 label.textContent = subject.subject;
                 
-                div.appendChild(checkbox);
-                div.appendChild(label);
-                list.appendChild(div);
+                item.appendChild(checkbox);
+                item.appendChild(label);
+                item.addEventListener('click', (e) => {
+                    if (e.target !== checkbox) {
+                        checkbox.checked = !checkbox.checked;
+                        updateGenerateBtn();
+                    }
+                });
+                
+                grid.appendChild(item);
             });
             
-            document.getElementById('electivesBox').classList.add('active');
+            document.getElementById('electivesSection').classList.add('active');
             updateGenerateBtn();
         }
 
         function updateGenerateBtn() {
-            const checkboxes = document.querySelectorAll('#electivesList input[type="checkbox"]');
+            const checkboxes = document.querySelectorAll('#electivesGrid input[type="checkbox"]');
             selectedElectives.clear();
             
             checkboxes.forEach(cb => {
@@ -295,23 +347,25 @@
                 .filter((s, idx) => selectedElectives.has(idx))
                 .map(s => s.subject.split(':')[0]);
 
+            console.log('Selected elective names:', selectedElectiveNames);
+
             const canvas = document.getElementById('canvas');
             const ctx = canvas.getContext('2d');
             
             canvas.width = 3200;
             canvas.height = 1600;
 
-            ctx.fillStyle = '#1a1a1a';
+            ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-            ctx.fillStyle = '#ffffff';
+            ctx.fillStyle = '#333';
             ctx.font = 'bold 64px sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText('Weekly Class Timetable', canvas.width / 2, 80);
             
             const batchName = document.getElementById('batch').value;
             ctx.font = '32px sans-serif';
-            ctx.fillStyle = '#999';
+            ctx.fillStyle = '#666';
             ctx.fillText(batchName, canvas.width / 2, 130);
 
             const startY = 200;
@@ -320,80 +374,101 @@
             const slotHeight = 240;
             const gap = 6;
 
-            // Draw time headers
             ctx.font = 'bold 20px sans-serif';
-            ctx.fillStyle = '#999';
+            ctx.fillStyle = '#666';
             ctx.textAlign = 'center';
             times.forEach((time, i) => {
                 const x = dayWidth + i * slotWidth + slotWidth / 2;
                 ctx.fillText(time, x, startY + 40);
             });
 
-            // Draw timetable using actual grid data
             days.forEach((day, dayIndex) => {
                 const y = startY + 80 + dayIndex * (slotHeight + gap);
                 
-                ctx.fillStyle = '#ffffff';
+                ctx.fillStyle = '#333';
                 ctx.font = 'bold 32px sans-serif';
                 ctx.textAlign = 'center';
                 ctx.fillText(day, dayWidth / 2, y + slotHeight / 2 + 10);
 
                 const daySchedule = timetable[day] || [];
+                console.log(`${day} schedule:`, daySchedule);
                 
                 daySchedule.forEach((cellContent, slotIndex) => {
                     const x = dayWidth + slotIndex * slotWidth;
                     
-                    // Check if cell has actual content (not just placeholder slots or empty)
+                    console.log(`Processing ${day} slot ${slotIndex}: "${cellContent}"`);
+                    
+                    // Check if it's a LAB slot FIRST
+                    if (cellContent && typeof cellContent === 'string' && cellContent.trim().startsWith('LAB-')) {
+                        console.log(`Found LAB slot: ${cellContent}`);
+                        
+                        // Find lab subjects with lab component (ltp contains '-2')
+                        const labSubjects = allSubjects.filter(s => s.ltp && s.ltp.includes('-2'));
+                        console.log('Lab subjects found:', labSubjects);
+                        
+                        const labNumber = parseInt(cellContent.trim().split('-')[1]);
+                        console.log('Lab number:', labNumber);
+                        
+                        // Cycle through available labs (use modulo to wrap around)
+                        const labIndex = (labNumber - 1) % labSubjects.length;
+                        console.log('Lab index (after modulo):', labIndex);
+                        
+                        const labInfo = labSubjects[labIndex];
+                        console.log('Lab info:', labInfo);
+                        
+                        if (labInfo) {
+                            ctx.fillStyle = slotColors['LAB'];
+                            ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                            
+                            ctx.fillStyle = '#ffffff';
+                            ctx.font = '18px sans-serif';
+                            ctx.textAlign = 'center';
+                            ctx.fillText(abbreviateRoom(labInfo.room || ''), x + slotWidth / 2, y + 50);
+                            
+                            ctx.font = 'bold 24px sans-serif';
+                            const labCode = labInfo.subject.split(':')[0];
+                            ctx.fillText(labCode, x + slotWidth / 2, y + 100);
+                            
+                            const labName = labInfo.subject.split(':')[1]?.trim();
+                            if (labName) {
+                                ctx.font = '18px sans-serif';
+                                ctx.fillText(abbreviate(labName), x + slotWidth / 2, y + 140);
+                            }
+                            
+                            console.log(`Rendered LAB: ${labCode}`);
+                        } else {
+                            console.log('No lab info found, rendering empty');
+                            ctx.fillStyle = '#f5f5f5';
+                            ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                        }
+                        return; // Skip to next slot
+                    }
+                    
+                    // Check if it's a placeholder
                     const isPlaceholder = !cellContent || 
                                         cellContent.trim() === '' ||
-                                        /^[A-Z]$/.test(cellContent.trim()) ||  // Single letter slots (G, H, X, D, etc.)
-                                        cellContent.trim().endsWith('*') ||     // O*, L*, etc.
-                                        cellContent.trim() === 'F';             // F slot placeholder
+                                        /^[A-Z]$/.test(cellContent.trim()) ||
+                                        cellContent.trim().endsWith('*') ||
+                                        cellContent.trim() === 'F';
                     
-                    if (!isPlaceholder) {
-                        // Check if it's a multi-elective slot
-                        if (cellContent.includes(',')) {
-                            // Split electives and check if any selected
-                            const electives = cellContent.split(',').map(e => e.trim());
-                            const matchedElective = electives.find(e => 
-                                selectedElectiveNames.some(sel => e.includes(sel))
+                    if (isPlaceholder) {
+                        ctx.fillStyle = '#f5f5f5';
+                        ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                        return;
+                    }
+                    
+                    // Check if it's a multi-elective slot
+                    if (cellContent.includes(',')) {
+                        const electives = cellContent.split(',').map(e => e.trim());
+                        const matchedElective = electives.find(e => 
+                            selectedElectiveNames.some(sel => e.includes(sel))
+                        );
+                        
+                        if (matchedElective) {
+                            const subject = allSubjects.find(s => 
+                                matchedElective.includes(s.subject.split(':')[0])
                             );
-                            
-                            if (matchedElective) {
-                                const subject = allSubjects.find(s => 
-                                    matchedElective.includes(s.subject.split(':')[0])
-                                );
-                                const color = subject && subject.slot ? slotColors[subject.slot] : '#22d3ee';
-                                
-                                ctx.fillStyle = color;
-                                ctx.fillRect(x, y, slotWidth - gap, slotHeight);
-                                
-                                ctx.fillStyle = '#ffffff';
-                                ctx.font = '18px sans-serif';
-                                ctx.textAlign = 'center';
-                                ctx.fillText(subject?.room || '', x + slotWidth / 2, y + 50);
-                                ctx.font = 'bold 24px sans-serif';
-                                
-                                const displayCode = matchedElective.split(':')[0];
-                                ctx.fillText(displayCode, x + slotWidth / 2, y + 100);
-                                
-                                // Add subject name if available
-                                const fullName = subject?.subject.split(':')[1]?.trim();
-                                if (fullName) {
-                                    ctx.font = '18px sans-serif';
-                                    ctx.fillText(fullName.substring(0, 15), x + slotWidth / 2, y + 140);
-                                }
-                            } else {
-                                // Empty if no elective selected
-                                ctx.fillStyle = '#2a2a2a';
-                                ctx.fillRect(x, y, slotWidth - gap, slotHeight);
-                            }
-                        } else {
-                            // Regular subject
-                            const subjectCode = cellContent.split(':')[0].trim();
-                            const subject = allSubjects.find(s => s.subject.includes(subjectCode));
-                            const color = cellContent.includes('LAB') ? slotColors['LAB'] : 
-                                         (subject && subject.slot ? slotColors[subject.slot] : '#888');
+                            const color = subject && subject.slot ? slotColors[subject.slot] : '#22d3ee';
                             
                             ctx.fillStyle = color;
                             ctx.fillRect(x, y, slotWidth - gap, slotHeight);
@@ -401,25 +476,48 @@
                             ctx.fillStyle = '#ffffff';
                             ctx.font = '18px sans-serif';
                             ctx.textAlign = 'center';
-                            ctx.fillText(subject?.room || '', x + slotWidth / 2, y + 50);
+                            ctx.fillText(abbreviateRoom(subject?.room || ''), x + slotWidth / 2, y + 50);
+                            ctx.font = 'bold 24px sans-serif';
                             
-                            ctx.font = 'bold 26px sans-serif';
-                            ctx.fillText(subjectCode, x + slotWidth / 2, y + 100);
+                            const displayCode = matchedElective.split(':')[0];
+                            ctx.fillText(displayCode, x + slotWidth / 2, y + 100);
                             
-                            // Add subject name if available
                             const fullName = subject?.subject.split(':')[1]?.trim();
                             if (fullName) {
                                 ctx.font = '18px sans-serif';
-                                ctx.fillText(fullName.substring(0, 15), x + slotWidth / 2, y + 140);
+                                ctx.fillText(abbreviate(fullName), x + slotWidth / 2, y + 140);
                             }
+                        } else {
+                            ctx.fillStyle = '#f5f5f5';
+                            ctx.fillRect(x, y, slotWidth - gap, slotHeight);
                         }
                     } else {
-                        // Empty slot
-                        ctx.fillStyle = '#2a2a2a';
+                        // Regular subject
+                        const subjectCode = cellContent.split(':')[0].trim();
+                        const subject = allSubjects.find(s => s.subject.includes(subjectCode));
+                        const color = subject && subject.slot ? slotColors[subject.slot] : '#888';
+                        
+                        ctx.fillStyle = color;
                         ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                        
+                        ctx.fillStyle = '#ffffff';
+                        ctx.font = '18px sans-serif';
+                        ctx.textAlign = 'center';
+                        ctx.fillText(abbreviateRoom(subject?.room || ''), x + slotWidth / 2, y + 50);
+                        
+                        ctx.font = 'bold 26px sans-serif';
+                        ctx.fillText(subjectCode, x + slotWidth / 2, y + 100);
+                        
+                        const fullName = subject?.subject.split(':')[1]?.trim();
+                        if (fullName) {
+                            ctx.font = '18px sans-serif';
+                            ctx.fillText(abbreviate(fullName), x + slotWidth / 2, y + 140);
+                        }
                     }
                 });
             });
+            
+            console.log('Timetable generation complete');
         }
 
         function downloadTimetable() {
