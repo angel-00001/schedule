@@ -1,0 +1,157 @@
+{
+  "NC Jain School of Decision Sciences & Engineering": {
+    "DS- 2-Year M.Tech II-Semester": {
+      "subjects": [
+        {
+          "subject": "ME-DSE 521: Stochastic Decision Modelling",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "D1"
+        },
+        {
+          "subject": "ME-DSE 522: Simulation for Decision Making",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "D1"
+        },
+        {
+          "subject": "ME-DSE 592: Simulation Lab",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "ME-DSE 593: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "ME-DSE 523: Machine Learning for Decision Making",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "D1"
+        },
+        {
+          "subject": "ME-DSE 524: Supply Chain & Logistics Management",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "ME-DSE 535: Total Quality Management",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "ME-DSE 521",
+          "",
+          "X",
+          "ME-DSE 535",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "B",
+          "C",
+          "",
+          "ME-DSE 522",
+          "",
+          "ME-DSE 524",
+          "L*",
+          "ME-DSE 535",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "A",
+          "B",
+          "C",
+          "",
+          "ME-DSE 522",
+          "",
+          "ME-DSE 524",
+          "L*",
+          "ME-DSE 535",
+          "ME-DSE 592",
+          "ME-DSE 592",
+          "ME-DSE 592"
+        ],
+        "THU": [
+          "ME-DSE 522",
+          "B",
+          "",
+          "G",
+          "",
+          "ME-DSE 521",
+          "",
+          "X",
+          "ME-DSE 524",
+          "ME-DSE 523",
+          "ME-DSE 523",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "B",
+          "C",
+          "",
+          "ME-DSE 522",
+          "",
+          "ME-DSE 524",
+          "L*",
+          "ME-DSE 523",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "DS- 2-Year M.Tech IV-Semester": {
+      "subjects": [
+        {
+          "subject": "ME-DSE 595: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "DS- 2-Year M.Tech VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "DS- 2-Year M.Tech VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    }
+  }
+}

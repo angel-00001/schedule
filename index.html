@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #1a1a1a;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        .form-card {
+            background: #2a2a2a;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            font-size: 0.95em;
+            border: 1px solid #444;
+            border-radius: 6px;
+            background: #333;
+            color: white;
+        }
+
+        .electives-box {
+            display: none;
+            background: #333;
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .electives-box.active {
+            display: block;
+        }
+
+        .electives-box h4 {
+            margin-bottom: 8px;
+            font-size: 0.9em;
+            color: #667eea;
+        }
+
+        .checkbox-item {
+            padding: 6px;
+            margin-bottom: 4px;
+            font-size: 0.85em;
+        }
+
+        .checkbox-item input {
+            margin-right: 8px;
+        }
+
+        button {
+            width: 100%;
+            background: #4ade80;
+            color: #1a1a1a;
+            border: none;
+            padding: 12px;
+            font-size: 1em;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+
+        .output-section {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .output-section.active {
+            display: block;
+        }
+
+        #canvas {
+            max-width: 100%;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        .download-btn {
+            background: #818cf8;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Timetable Generator</h1>
+
+        <div class="form-card">
+            <select id="branch">
+                <option value="">Loading...</option>
+            </select>
+
+            <select id="batch" disabled>
+                <option value="">Select branch first</option>
+            </select>
+
+            <div class="electives-box" id="electivesBox">
+                <h4>Select Your Electives</h4>
+                <div id="electivesList"></div>
+            </div>
+
+            <button id="generateBtn" disabled>Generate Timetable</button>
+        </div>
+
+        <div class="output-section" id="outputSection">
+            <canvas id="canvas"></canvas>
+            <button class="download-btn" onclick="downloadTimetable()">Download</button>
+        </div>
+    </div>
+
+    <script>
+        const days = ['MON', 'TUE', 'WED', 'THU', 'FRI'];
+        const times = ['8:00-8:55', '9:00-9:55', '10:00-10:55', '10:00-11:25', '11:00-11:55', 
+                       '11:30-12:55', '12:00-12:55', '13:30-14:25', '14:30-15:25', '15:30-16:25', 
+                       '16:30-17:25', '17:30-18:25'];
+        
+        const slotColors = {
+            'A': '#c084fc', 'B': '#818cf8', 'C': '#14b8a6', 'D': '#fb923c',
+            'E': '#f87171', 'F': '#a3e635', 'G': '#4ade80', 'H': '#06b6d4',
+            'I': '#22d3ee', 'J': '#a78bfa', 'K': '#f472b6', 'L': '#fbbf24',
+            'LAB': '#eab308'
+        };
+
+        let branchesIndex = null;
+        let currentBranchData = null;
+        let allSubjects = [];
+        let timetable = {};
+        let selectedElectives = new Set();
+
+        async function loadBranchesIndex() {
+            try {
+                const response = await fetch('data/index.json');
+                branchesIndex = await response.json();
+                
+                const branchSelect = document.getElementById('branch');
+                branchSelect.innerHTML = '<option value="">-- Select Branch --</option>';
+                
+                branchesIndex.branches.forEach(branch => {
+                    const option = document.createElement('option');
+                    option.value = branch.filename;
+                    option.textContent = branch.name;
+                    branchSelect.appendChild(option);
+                });
+            } catch (error) {
+                alert('Error loading data');
+            }
+        }
+
+        document.getElementById('branch').addEventListener('change', async function() {
+            const filename = this.value;
+            const batchSelect = document.getElementById('batch');
+            
+            if (!filename) {
+                batchSelect.disabled = true;
+                return;
+            }
+
+            try {
+                const response = await fetch(`data/${filename}`);
+                currentBranchData = await response.json();
+                
+                const branchName = Object.keys(currentBranchData)[0];
+                const batches = currentBranchData[branchName];
+                
+                batchSelect.innerHTML = '<option value="">-- Select Batch --</option>';
+                Object.keys(batches).forEach(batchName => {
+                    const option = document.createElement('option');
+                    option.value = batchName;
+                    option.textContent = batchName;
+                    batchSelect.appendChild(option);
+                });
+                
+                batchSelect.disabled = false;
+            } catch (error) {
+                alert('Error loading branch data');
+            }
+        });
+
+        document.getElementById('batch').addEventListener('change', function() {
+            const batchName = this.value;
+            document.getElementById('electivesBox').classList.remove('active');
+            
+            if (!batchName || !currentBranchData) {
+                document.getElementById('generateBtn').disabled = true;
+                return;
+            }
+
+            const branchName = Object.keys(currentBranchData)[0];
+            const batchData = currentBranchData[branchName][batchName];
+            allSubjects = batchData.subjects;
+            timetable = batchData.timetable;
+            
+            const electiveSubjects = allSubjects.filter(s => 
+                s.type === 'HU' || s.type === 'DE' || s.type === 'OE' || s.type === 'HS'
+            );
+            
+            if (electiveSubjects.length > 0) {
+                showElectives(electiveSubjects);
+            } else {
+                document.getElementById('generateBtn').disabled = false;
+            }
+        });
+
+        function showElectives(electives) {
+            const list = document.getElementById('electivesList');
+            list.innerHTML = '';
+            selectedElectives.clear();
+            
+            electives.forEach((subject, idx) => {
+                const div = document.createElement('div');
+                div.className = 'checkbox-item';
+                
+                const checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+                checkbox.id = `elec-${idx}`;
+                checkbox.value = idx;
+                checkbox.addEventListener('change', updateGenerateBtn);
+                
+                const label = document.createElement('label');
+                label.htmlFor = `elec-${idx}`;
+                label.textContent = subject.subject;
+                
+                div.appendChild(checkbox);
+                div.appendChild(label);
+                list.appendChild(div);
+            });
+            
+            document.getElementById('electivesBox').classList.add('active');
+            updateGenerateBtn();
+        }
+
+        function updateGenerateBtn() {
+            const checkboxes = document.querySelectorAll('#electivesList input[type="checkbox"]');
+            selectedElectives.clear();
+            
+            checkboxes.forEach(cb => {
+                if (cb.checked) selectedElectives.add(parseInt(cb.value));
+            });
+            
+            const electiveSubjects = allSubjects.filter(s => 
+                s.type === 'HU' || s.type === 'DE' || s.type === 'OE' || s.type === 'HS'
+            );
+            
+            document.getElementById('generateBtn').disabled = 
+                electiveSubjects.length > 0 && selectedElectives.size === 0;
+        }
+
+        document.getElementById('generateBtn').addEventListener('click', function() {
+            generateTimetable();
+            document.getElementById('outputSection').classList.add('active');
+            document.getElementById('outputSection').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        function generateTimetable() {
+            const electiveSubjects = allSubjects.filter(s => 
+                s.type === 'HU' || s.type === 'DE' || s.type === 'OE' || s.type === 'HS'
+            );
+            const selectedElectiveNames = electiveSubjects
+                .filter((s, idx) => selectedElectives.has(idx))
+                .map(s => s.subject.split(':')[0]);
+
+            const canvas = document.getElementById('canvas');
+            const ctx = canvas.getContext('2d');
+            
+            canvas.width = 3200;
+            canvas.height = 1600;
+
+            ctx.fillStyle = '#1a1a1a';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 64px sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('Weekly Class Timetable', canvas.width / 2, 80);
+            
+            const batchName = document.getElementById('batch').value;
+            ctx.font = '32px sans-serif';
+            ctx.fillStyle = '#999';
+            ctx.fillText(batchName, canvas.width / 2, 130);
+
+            const startY = 200;
+            const dayWidth = 160;
+            const slotWidth = 240;
+            const slotHeight = 240;
+            const gap = 6;
+
+            // Draw time headers
+            ctx.font = 'bold 20px sans-serif';
+            ctx.fillStyle = '#999';
+            ctx.textAlign = 'center';
+            times.forEach((time, i) => {
+                const x = dayWidth + i * slotWidth + slotWidth / 2;
+                ctx.fillText(time, x, startY + 40);
+            });
+
+            // Draw timetable using actual grid data
+            days.forEach((day, dayIndex) => {
+                const y = startY + 80 + dayIndex * (slotHeight + gap);
+                
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 32px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(day, dayWidth / 2, y + slotHeight / 2 + 10);
+
+                const daySchedule = timetable[day] || [];
+                
+                daySchedule.forEach((cellContent, slotIndex) => {
+                    const x = dayWidth + slotIndex * slotWidth;
+                    
+                    // Check if cell has actual content (not just placeholder slots or empty)
+                    const isPlaceholder = !cellContent || 
+                                        cellContent.trim() === '' ||
+                                        /^[A-Z]$/.test(cellContent.trim()) ||  // Single letter slots (G, H, X, D, etc.)
+                                        cellContent.trim().endsWith('*') ||     // O*, L*, etc.
+                                        cellContent.trim() === 'F';             // F slot placeholder
+                    
+                    if (!isPlaceholder) {
+                        // Check if it's a multi-elective slot
+                        if (cellContent.includes(',')) {
+                            // Split electives and check if any selected
+                            const electives = cellContent.split(',').map(e => e.trim());
+                            const matchedElective = electives.find(e => 
+                                selectedElectiveNames.some(sel => e.includes(sel))
+                            );
+                            
+                            if (matchedElective) {
+                                const subject = allSubjects.find(s => 
+                                    matchedElective.includes(s.subject.split(':')[0])
+                                );
+                                const color = subject && subject.slot ? slotColors[subject.slot] : '#22d3ee';
+                                
+                                ctx.fillStyle = color;
+                                ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                                
+                                ctx.fillStyle = '#ffffff';
+                                ctx.font = '18px sans-serif';
+                                ctx.textAlign = 'center';
+                                ctx.fillText(subject?.room || '', x + slotWidth / 2, y + 50);
+                                ctx.font = 'bold 24px sans-serif';
+                                
+                                const displayCode = matchedElective.split(':')[0];
+                                ctx.fillText(displayCode, x + slotWidth / 2, y + 100);
+                                
+                                // Add subject name if available
+                                const fullName = subject?.subject.split(':')[1]?.trim();
+                                if (fullName) {
+                                    ctx.font = '18px sans-serif';
+                                    ctx.fillText(fullName.substring(0, 15), x + slotWidth / 2, y + 140);
+                                }
+                            } else {
+                                // Empty if no elective selected
+                                ctx.fillStyle = '#2a2a2a';
+                                ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                            }
+                        } else {
+                            // Regular subject
+                            const subjectCode = cellContent.split(':')[0].trim();
+                            const subject = allSubjects.find(s => s.subject.includes(subjectCode));
+                            const color = cellContent.includes('LAB') ? slotColors['LAB'] : 
+                                         (subject && subject.slot ? slotColors[subject.slot] : '#888');
+                            
+                            ctx.fillStyle = color;
+                            ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                            
+                            ctx.fillStyle = '#ffffff';
+                            ctx.font = '18px sans-serif';
+                            ctx.textAlign = 'center';
+                            ctx.fillText(subject?.room || '', x + slotWidth / 2, y + 50);
+                            
+                            ctx.font = 'bold 26px sans-serif';
+                            ctx.fillText(subjectCode, x + slotWidth / 2, y + 100);
+                            
+                            // Add subject name if available
+                            const fullName = subject?.subject.split(':')[1]?.trim();
+                            if (fullName) {
+                                ctx.font = '18px sans-serif';
+                                ctx.fillText(fullName.substring(0, 15), x + slotWidth / 2, y + 140);
+                            }
+                        }
+                    } else {
+                        // Empty slot
+                        ctx.fillStyle = '#2a2a2a';
+                        ctx.fillRect(x, y, slotWidth - gap, slotHeight);
+                    }
+                });
+            });
+        }
+
+        function downloadTimetable() {
+            const canvas = document.getElementById('canvas');
+            const link = document.createElement('a');
+            link.download = 'timetable.png';
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+
+        loadBranchesIndex();
+    </script>
+</body>
+</html>

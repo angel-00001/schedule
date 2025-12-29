@@ -1,0 +1,3355 @@
+{
+  "Civil Engineering": {
+    "CE- 4-Year B.Tech. II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-101: Basic Surveying",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "A",
+          "room": "LT1.1A"
+        },
+        {
+          "subject": "CE-102: Surveying Laboratory",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-103: Building Materials and Construction",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "2-0-0",
+          "slot": "F",
+          "room": "LT1.1A"
+        },
+        {
+          "subject": "CE-104: Concrete Laboratory",
+          "type": "C",
+          "credits": "1.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-105: Building Planning, Drawing and Estimation",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CSO-101: Computer Programming",
+          "type": "C",
+          "credits": "5.00",
+          "ltp": "3-1-2",
+          "slot": "D",
+          "room": "LT1.1A"
+        },
+        {
+          "subject": "MA-102: Engineering Mathematics-II",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "3-1-0",
+          "slot": "C",
+          "room": "LT1.1A"
+        },
+        {
+          "subject": "HLM-141: Philosophy",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.2A"
+        },
+        {
+          "subject": "HLM-151: Development of Societies",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.1C"
+        },
+        {
+          "subject": "HLM-152: History and Civilization",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.1A, LT1.1B"
+        },
+        {
+          "subject": "HLM-153: Education and Self",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.2B, LT3.3A"
+        },
+        {
+          "subject": "HLM-311: Introduction to Elements of Literature",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.3A"
+        },
+        {
+          "subject": "HLM-331: Language and Communication",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.3B"
+        },
+        {
+          "subject": "HLM-342: Formal Logic",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.1A"
+        },
+        {
+          "subject": "HLM-371: Introduction to Environmental Studies",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.1B"
+        },
+        {
+          "subject": "PE-101: Elementary Physical Education",
+          "type": "PE",
+          "credits": "2.50",
+          "ltp": "0-1-3",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "MA-102",
+          "CE-101",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-103",
+          "CE-105",
+          "CE-105",
+          "O*"
+        ],
+        "TUE": [
+          "CE-101",
+          "B",
+          "MA-102",
+          "",
+          "CSO-101",
+          "",
+          "E",
+          "L*",
+          "CE-103",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "CE-101",
+          "B",
+          "MA-102",
+          "",
+          "CSO-101",
+          "",
+          "E",
+          "L*",
+          "CE-103",
+          "CE-104",
+          "CE-104",
+          "CE-104"
+        ],
+        "THU": [
+          "CSO-101",
+          "B",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "E",
+          "HLM-141, HLM-151, HLM-152, HLM-153, HLM-311, HLM-331, HLM-342, HLM-371",
+          "HLM-141, HLM-151, HLM-152, HLM-153, HLM-311, HLM-331, HLM-342, HLM-371",
+          "O*"
+        ],
+        "FRI": [
+          "CE-101",
+          "B",
+          "MA-102",
+          "",
+          "CSO-101",
+          "",
+          "E",
+          "L*",
+          "HLM-141, HLM-151, HLM-152, HLM-153, HLM-311, HLM-331, HLM-342, HLM-371",
+          "CE-104",
+          "CE-104",
+          "O*"
+        ]
+      }
+    },
+    "CE- 4-Year B.Tech. IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-206: Building Planning, Drawing and Estimation",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-221: Geotechnical Engineering - I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "C",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-222: Geotechnical Engineering Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-231: Structural Mechanics - I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-241: Environmental Engineering-I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-242: Environmental Engineering Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-251: Transportation Engineering - I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-252: Transportation Engineering Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-291: Exploratory Project",
+          "type": "C",
+          "credits": "5.00",
+          "ltp": "0-0-5",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-221",
+          "A",
+          "",
+          "MA-203",
+          "",
+          "CE-241",
+          "",
+          "X",
+          "F",
+          "CE-222",
+          "CE-222",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-251",
+          "CE-221",
+          "",
+          "CE-231",
+          "",
+          "E",
+          "L*",
+          "F",
+          "CE-206",
+          "CE-206",
+          "CE-206"
+        ],
+        "WED": [
+          "A",
+          "CE-251",
+          "CE-221",
+          "",
+          "CE-231",
+          "",
+          "E",
+          "L*",
+          "F",
+          "CE-252",
+          "CE-252",
+          "CE-252"
+        ],
+        "THU": [
+          "CE-231",
+          "CE-251",
+          "",
+          "MA-203",
+          "",
+          "CE-241",
+          "",
+          "X",
+          "E",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-251",
+          "CE-221",
+          "",
+          "CE-231",
+          "",
+          "E",
+          "L*",
+          "I",
+          "CE-242",
+          "CE-242",
+          "O*"
+        ]
+      }
+    },
+    "CE- 4-Year B.Tech. VI-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-311: Open Channel Flow",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "D",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-314: Open Channel Flow Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-334: Design of Steel Structure",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "B",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-335: Drawing & Detailing of Steel Structures",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-337: Prestressed Concrete Design",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-343: Rural Water Supply and Onsite Sanitation Systems",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-353: Traffic Engineering",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "G2"
+        },
+        {
+          "subject": "BC-221: Fundamentals of Microbiology",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-2",
+          "slot": "F",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BC-222: Transport Phenomenon in Microbial Systems",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BM-502: Biomedical Signal and Image Processing",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT1.2A"
+        },
+        {
+          "subject": "BM-531: Tissue Engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.3B"
+        },
+        {
+          "subject": "CHE-231: Energy Resources and Utilization",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT-3, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHE-241: Industrial Pollution and Control",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT-4, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHI-423: Adsorption and Heterogeneous Catalysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "G 12"
+        },
+        {
+          "subject": "CHI-461: Instrumentation Method of Chemical Analysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT 1. 1B"
+        },
+        {
+          "subject": "CSE-465: Advanced Databases",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT 2.22"
+        },
+        {
+          "subject": "CSE-537: Network Security",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT 2.22"
+        },
+        {
+          "subject": "CSM-433: Digital Image Processing",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-2",
+          "slot": "I",
+          "room": "LT 2.12"
+        },
+        {
+          "subject": "CSO-314: Powers of Artificial Intelligence",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EC-414: Modern Coding Theory",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-414: Optimal and Adaptive control System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-439: Elements of Power Electronic and Applications",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EO-202: Analogue Circuits and Systems",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EP-432: Photonics and Optoelectronics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MA-413: Distribution Theory",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MCR-404: Plant, Equipment and Furnace Design",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "New Class Room, Department Building"
+        },
+        {
+          "subject": "ME-314: Mechatronics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "G7"
+        },
+        {
+          "subject": "ME-512: Computer-aided Design",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-312: Mine Closure planning",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-332: Fundamentals of Rock Mechanics Instrumentation",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-402: Composite Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-502: Introduction to polymeric materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MT-205: Phase Diagrams",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT-1"
+        },
+        {
+          "subject": "MT-221: Metallography Techniques",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT-1"
+        },
+        {
+          "subject": "PH-443: Nutraceuticals and Herbal Cosmetics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "Department MLT"
+        },
+        {
+          "subject": "PH-525: Computational Drug Design",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "Department MLT"
+        },
+        {
+          "subject": "PHY-211: Solar and Space Plasma Physics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "CE-353",
+          "",
+          "H",
+          "",
+          "X",
+          "BC-221, BM-502, CE-343, CHE-231, CHE-241, CHI-423, CHI-461, CSE-465, CSO-314, EC-414, EE-414, EO-202, EP-432, MA-413, MCR-404, ME-314, ME-512, MN-312, MN-332, MS-402, MT-205, PH-443, PH-525",
+          "LAB-1",
+          "LAB-1",
+          "EE-439"
+        ],
+        "TUE": [
+          "A",
+          "CE-334",
+          "C",
+          "",
+          "CE-311",
+          "",
+          "CE-337",
+          "L*",
+          "BC-221, BM-502, CE-343, CHE-231, CHE-241, CHI-423, CHI-461, CSE-465, CSO-314, EC-414, EE-414, EO-202, EP-432, MA-413, MCR-404, ME-314, ME-512, MN-312, MN-332, MS-402, MT-205, PH-443, PH-525",
+          "CE-314",
+          "CE-314",
+          "CE-314"
+        ],
+        "WED": [
+          "A",
+          "CE-334",
+          "C",
+          "",
+          "CE-311",
+          "",
+          "CE-337",
+          "L*",
+          "BC-221, BM-502, CE-343, CHE-231, CHE-241, CHI-423, CHI-461, CSE-465, CSO-314, EC-414, EE-414, EO-202, EP-432, MA-413, MCR-404, ME-314, ME-512, MN-312, MN-332, MS-402, MT-205, PH-443, PH-525",
+          "CE-335",
+          "CE-335",
+          "CE-335"
+        ],
+        "THU": [
+          "CE-311",
+          "CE-334",
+          "",
+          "CE-353",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-337",
+          "BC-222, BM-531, CSE-537, CSM-433, MS-502, MT-221, PHY-211",
+          "BC-222, BM-531, CSE-537, CSM-433, MS-502, MT-221, PHY-211",
+          "EE-439"
+        ],
+        "FRI": [
+          "A",
+          "CE-334",
+          "C",
+          "",
+          "CE-311",
+          "",
+          "CE-337",
+          "L*",
+          "BC-222, BM-531, CSE-537, CSM-433, MS-502, MT-221, PHY-211",
+          "LAB-4",
+          "LAB-4",
+          "EE-439"
+        ]
+      }
+    },
+    "CE- 4-Year B.Tech. VIII-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-401: Construction Economics and Management",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "A",
+          "room": "G1"
+        },
+        {
+          "subject": "CE-412: Irrigation Engineering",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "H",
+          "room": "G1"
+        },
+        {
+          "subject": "CE-432: Advanced Design of RC Structures",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "G1"
+        },
+        {
+          "subject": "AR-322: Architectural Conservation",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.4B"
+        },
+        {
+          "subject": "AR-323: Low cost Building Materials and Techniques",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.4C"
+        },
+        {
+          "subject": "BC-333: Structural Biology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BC-427: Textile Biotechnology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "institute LT 3"
+        },
+        {
+          "subject": "BM-312: Linear Control theory and its Application to Physiological System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "D&VT3"
+        },
+        {
+          "subject": "CHE-352: Biochemical Engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-4, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHE-441: Safety and Hazard Analysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-3, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHI-332: Waste Management Technology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G 13"
+        },
+        {
+          "subject": "CSE-352: Computer Vision",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT 2.21"
+        },
+        {
+          "subject": "CSO-432: Artificial Intelligence (AI) for Programmers",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CY-524: Bioinorganic Chemistry",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "F9"
+        },
+        {
+          "subject": "EC-314: Telecommunication Networks",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EC-415: Stochastic Processes",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-345: Artificial Intelligence",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-349: Fundamentals of Power Transmission and Distribution System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EP-362: Microwave Remote Sensing",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "HID-334: Climate Change and Environment",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT1.3B"
+        },
+        {
+          "subject": "HPY-326: Entrepreneurship : Mindset, Behaviour and Action",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT1.3A"
+        },
+        {
+          "subject": "HSL-301: Understanding Political and Social Change in India",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.3C"
+        },
+        {
+          "subject": "MA-323: Fluid Dynamics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MA-341: Stochastic Process",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MCR-508: Diffusion and Sintering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "New Class Room, Department Building"
+        },
+        {
+          "subject": "MD-510: Artificial Intelligence in Medical Devices",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.3B"
+        },
+        {
+          "subject": "ME-421: Control system engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G7"
+        },
+        {
+          "subject": "ME-566: Integrated Product Design & Development",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "M2"
+        },
+        {
+          "subject": "MN-442: Principles of Mechanical Excavation in Rockmass",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-482: Environmental Management in coal preparation plant",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-431: Advanced Ceramics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MT-314: Materials Processing Technologies",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-2"
+        },
+        {
+          "subject": "MT-324: Electronic and Magnetic Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "LT-2"
+        },
+        {
+          "subject": "PH-312: Hospital and Clinical Pharmacy",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "Department Conference Room"
+        },
+        {
+          "subject": "PH-323: Principles and Techniques in Molecular Biology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "Department Committee Room"
+        },
+        {
+          "subject": "PHY-321: Physics of Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-565",
+          "CE-401",
+          "",
+          "MA-323, ME-566, MT-324",
+          "",
+          "CE-412, LLN-305, LLN-307, LLN-312, LLT-303, LLT-305, MME-305, MME-306, MME-308, MOB-301",
+          "",
+          "X",
+          "CE-423",
+          "LAB-1",
+          "LAB-1",
+          "EE-349"
+        ],
+        "TUE": [
+          "CE-401",
+          "CE-627",
+          "CE-565",
+          "",
+          "CE-620N",
+          "",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "CE-423",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "CE-401",
+          "CE-627",
+          "CE-565",
+          "",
+          "CE-620N",
+          "",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "CE-423",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "CE-620N",
+          "CE-627",
+          "",
+          "MA-323, ME-566, MT-324",
+          "",
+          "CE-412, LLN-305, LLN-307, LLN-312, LLT-303, LLT-305, MME-305, MME-306, MME-308, MOB-301",
+          "",
+          "X",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "CE-424, CE-432",
+          "CE-424, CE-432",
+          "EE-349"
+        ],
+        "FRI": [
+          "CE-401",
+          "CE-627",
+          "CE-565",
+          "",
+          "CE-620N",
+          "",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "CE-424, CE-432",
+          "LAB-4",
+          "LAB-4",
+          "EE-349"
+        ]
+      }
+    },
+    "CE- 5-Year IDD IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-206: Building Planning, Drawing and Estimation",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-221: Geotechnical Engineering - I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "C",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-222: Geotechnical Engineering Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-231: Structural Mechanics - I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-241: Environmental Engineering-I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-242: Environmental Engineering Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-251: Transportation Engineering - I",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-252: Transportation Engineering Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-291: Exploratory Project",
+          "type": "C",
+          "credits": "5.00",
+          "ltp": "0-0-5",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-221",
+          "A",
+          "",
+          "MA-203",
+          "",
+          "CE-241",
+          "",
+          "X",
+          "F",
+          "CE-222",
+          "CE-222",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-251",
+          "CE-221",
+          "",
+          "CE-231",
+          "",
+          "E",
+          "L*",
+          "F",
+          "CE-206",
+          "CE-206",
+          "CE-206"
+        ],
+        "WED": [
+          "A",
+          "CE-251",
+          "CE-221",
+          "",
+          "CE-231",
+          "",
+          "E",
+          "L*",
+          "F",
+          "CE-252",
+          "CE-252",
+          "CE-252"
+        ],
+        "THU": [
+          "CE-231",
+          "CE-251",
+          "",
+          "MA-203",
+          "",
+          "CE-241",
+          "",
+          "X",
+          "E",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-251",
+          "CE-221",
+          "",
+          "CE-231",
+          "",
+          "E",
+          "L*",
+          "I",
+          "CE-242",
+          "CE-242",
+          "O*"
+        ]
+      }
+    },
+    "CE- 5-Year IDD VI-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-311: Open Channel Flow",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "D",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-314: Open Channel Flow Laboratory",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-334: Design of Steel Structure",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "B",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-335: Drawing & Detailing of Steel Structures",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-337: Prestressed Concrete Design",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-353: Traffic Engineering",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "G2"
+        },
+        {
+          "subject": "BC-221: Fundamentals of Microbiology",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-2",
+          "slot": "F",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BC-222: Transport Phenomenon in Microbial Systems",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BM-502: Biomedical Signal and Image Processing",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT1.2A"
+        },
+        {
+          "subject": "BM-531: Tissue Engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.3B"
+        },
+        {
+          "subject": "CHE-231: Energy Resources and Utilization",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT-3, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHE-241: Industrial Pollution and Control",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT-4, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHI-423: Adsorption and Heterogeneous Catalysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "G 12"
+        },
+        {
+          "subject": "CHI-461: Instrumentation Method of Chemical Analysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT 1. 1B"
+        },
+        {
+          "subject": "CSE-465: Advanced Databases",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT 2.22"
+        },
+        {
+          "subject": "CSE-537: Network Security",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT 2.22"
+        },
+        {
+          "subject": "CSM-433: Digital Image Processing",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-2",
+          "slot": "I",
+          "room": "LT 2.12"
+        },
+        {
+          "subject": "CSO-314: Powers of Artificial Intelligence",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EC-414: Modern Coding Theory",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-414: Optimal and Adaptive control System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-439: Elements of Power Electronic and Applications",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EO-202: Analogue Circuits and Systems",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EP-432: Photonics and Optoelectronics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MA-413: Distribution Theory",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MCR-404: Plant, Equipment and Furnace Design",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "New Class Room, Department Building"
+        },
+        {
+          "subject": "ME-314: Mechatronics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "G7"
+        },
+        {
+          "subject": "ME-512: Computer-aided Design",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-312: Mine Closure planning",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-332: Fundamentals of Rock Mechanics Instrumentation",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-402: Composite Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-502: Introduction to polymeric materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MT-205: Phase Diagrams",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "LT-1"
+        },
+        {
+          "subject": "MT-221: Metallography Techniques",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT-1"
+        },
+        {
+          "subject": "PH-443: Nutraceuticals and Herbal Cosmetics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "Department MLT"
+        },
+        {
+          "subject": "PH-525: Computational Drug Design",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "Department MLT"
+        },
+        {
+          "subject": "PHY-211: Solar and Space Plasma Physics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "CE-353",
+          "",
+          "H",
+          "",
+          "X",
+          "BC-221, BM-502, CHE-231, CHE-241, CHI-423, CHI-461, CSE-465, CSO-314, EC-414, EE-414, EO-202, EP-432, MA-413, MCR-404, ME-314, ME-512, MN-312, MN-332, MS-402, MT-205, PH-443, PH-525",
+          "LAB-1",
+          "LAB-1",
+          "EE-349, EE-439"
+        ],
+        "TUE": [
+          "A",
+          "CE-334",
+          "C",
+          "",
+          "CE-311",
+          "",
+          "CE-337",
+          "L*",
+          "BC-221, BM-502, CHE-231, CHE-241, CHI-423, CHI-461, CSE-465, CSO-314, EC-414, EE-414, EO-202, EP-432, MA-413, MCR-404, ME-314, ME-512, MN-312, MN-332, MS-402, MT-205, PH-443, PH-525",
+          "CE-314",
+          "CE-314",
+          "CE-314"
+        ],
+        "WED": [
+          "A",
+          "CE-334",
+          "C",
+          "",
+          "CE-311",
+          "",
+          "CE-337",
+          "L*",
+          "BC-221, BM-502, CHE-231, CHE-241, CHI-423, CHI-461, CSE-465, CSO-314, EC-414, EE-414, EO-202, EP-432, MA-413, MCR-404, ME-314, ME-512, MN-312, MN-332, MS-402, MT-205, PH-443, PH-525",
+          "CE-335",
+          "CE-335",
+          "CE-335"
+        ],
+        "THU": [
+          "CE-311",
+          "CE-334",
+          "",
+          "CE-353",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-337",
+          "BC-222, BM-531, CSE-537, CSM-433, MS-502, MT-221, PHY-211",
+          "BC-222, BM-531, CSE-537, CSM-433, MS-502, MT-221, PHY-211",
+          "EE-349, EE-439"
+        ],
+        "FRI": [
+          "A",
+          "CE-334",
+          "C",
+          "",
+          "CE-311",
+          "",
+          "CE-337",
+          "L*",
+          "BC-222, BM-531, CSE-537, CSM-433, MS-502, MT-221, PHY-211",
+          "LAB-4",
+          "LAB-4",
+          "EE-349, EE-439"
+        ]
+      }
+    },
+    "CE- 5-Year IDD VIII-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-401: Construction Economics and Management",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "A",
+          "room": "G1"
+        },
+        {
+          "subject": "CE-412: Irrigation Engineering",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "H",
+          "room": "G1"
+        },
+        {
+          "subject": "CE-591: Thesis",
+          "type": "C",
+          "credits": "10.00",
+          "ltp": "0-0-10",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-322: Architectural Conservation",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.4B"
+        },
+        {
+          "subject": "AR-323: Low cost Building Materials and Techniques",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.4C"
+        },
+        {
+          "subject": "BC-333: Structural Biology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BC-427: Textile Biotechnology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "institute LT 3"
+        },
+        {
+          "subject": "BM-312: Linear Control theory and its Application to Physiological System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "D&VT3"
+        },
+        {
+          "subject": "CHE-352: Biochemical Engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-4, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHE-441: Safety and Hazard Analysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-3, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHI-332: Waste Management Technology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G 13"
+        },
+        {
+          "subject": "CSE-352: Computer Vision",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT 2.21"
+        },
+        {
+          "subject": "CSO-432: Artificial Intelligence (AI) for Programmers",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CY-524: Bioinorganic Chemistry",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "F9"
+        },
+        {
+          "subject": "EC-314: Telecommunication Networks",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EC-415: Stochastic Processes",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-345: Artificial Intelligence",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-349: Fundamentals of Power Transmission and Distribution System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EP-362: Microwave Remote Sensing",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "HID-334: Climate Change and Environment",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT1.3B"
+        },
+        {
+          "subject": "HPY-326: Entrepreneurship : Mindset, Behaviour and Action",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT1.3A"
+        },
+        {
+          "subject": "HSL-301: Understanding Political and Social Change in India",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.3C"
+        },
+        {
+          "subject": "MA-323: Fluid Dynamics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MA-341: Stochastic Process",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MCR-508: Diffusion and Sintering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "New Class Room, Department Building"
+        },
+        {
+          "subject": "MD-510: Artificial Intelligence in Medical Devices",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.3B"
+        },
+        {
+          "subject": "ME-421: Control system engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G7"
+        },
+        {
+          "subject": "ME-566: Integrated Product Design & Development",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "M2"
+        },
+        {
+          "subject": "MN-442: Principles of Mechanical Excavation in Rockmass",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-482: Environmental Management in coal preparation plant",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-431: Advanced Ceramics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MT-314: Materials Processing Technologies",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-2"
+        },
+        {
+          "subject": "MT-324: Electronic and Magnetic Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "LT-2"
+        },
+        {
+          "subject": "PH-312: Hospital and Clinical Pharmacy",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "Department Conference Room"
+        },
+        {
+          "subject": "PH-323: Principles and Techniques in Molecular Biology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "Department Committee Room"
+        },
+        {
+          "subject": "PHY-321: Physics of Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-560, CE-565, CE-623N",
+          "CE-401",
+          "",
+          "MA-323, ME-566, MT-324",
+          "",
+          "CE-412, LLN-305, LLN-307, LLN-312, LLT-303, LLT-305, MME-305, MME-306, MME-308, MOB-301",
+          "",
+          "X",
+          "CE-566, CE-621N",
+          "CE-591",
+          "CE-591",
+          "EE-349"
+        ],
+        "TUE": [
+          "CE-401",
+          "CE-627",
+          "CE-560, CE-565, CE-623N",
+          "",
+          "CE-620N",
+          "",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "CE-566, CE-621N",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "CE-401",
+          "CE-627",
+          "CE-560, CE-565, CE-623N",
+          "",
+          "CE-620N",
+          "",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "CE-566, CE-621N",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "CE-620N",
+          "CE-627",
+          "",
+          "MA-323, ME-566, MT-324",
+          "",
+          "CE-412, LLN-305, LLN-307, LLN-312, LLT-303, LLT-305, MME-305, MME-306, MME-308, MOB-301",
+          "",
+          "X",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "CE-540",
+          "CE-540",
+          "EE-349"
+        ],
+        "FRI": [
+          "CE-401",
+          "CE-627",
+          "CE-560, CE-565, CE-623N",
+          "",
+          "CE-620N",
+          "",
+          "AR-322, AR-323, BC-333, BC-427, BM-312, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "CE-540",
+          "LAB-4",
+          "LAB-4",
+          "EE-349"
+        ]
+      }
+    },
+    "CE- 5-Year IDD X-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-692: Thesis",
+          "type": "C",
+          "credits": "50.00",
+          "ltp": "0-0-50",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Environmental Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-640: Laboratory Environmental Engineering - 2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-641: Environmental System Engineering II",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "C2"
+        },
+        {
+          "subject": "CE-642: Design of Water Supply and Wastewater Treatment System",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "C",
+          "room": "C2"
+        },
+        {
+          "subject": "CE-643: Air Pollution and Control",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "C2"
+        },
+        {
+          "subject": "CE-645: Solid Waste Engineering and Management",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "C2"
+        },
+        {
+          "subject": "CE-646: Environmental Impact Assessment and Auditing",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "C2"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-642",
+          "A",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-641",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-646",
+          "CE-642",
+          "",
+          "CE-645",
+          "",
+          "CE-643",
+          "L*",
+          "CE-641",
+          "CE-640",
+          "CE-640",
+          "CE-640"
+        ],
+        "WED": [
+          "A",
+          "CE-646",
+          "CE-642",
+          "",
+          "CE-645",
+          "",
+          "CE-643",
+          "L*",
+          "CE-641",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "CE-645",
+          "CE-646",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-643",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-646",
+          "CE-642",
+          "",
+          "CE-645",
+          "",
+          "CE-643",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Geotechnical Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-620: Laboratory Geotechnical Engineering - 2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-621: Advanced Foundation Engineering",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-622: Soil Dynamics",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-623: Rock Mechanics",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-624: Advanced Shear Strength of Soil",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "F1"
+        },
+        {
+          "subject": "CE-627: Geosynthesis and Their Applications",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "F1"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "CE-624",
+          "",
+          "X",
+          "F",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-627",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "CE-622",
+          "L*",
+          "F",
+          "CE-620",
+          "CE-620",
+          "CE-620"
+        ],
+        "WED": [
+          "A",
+          "CE-627",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "CE-622",
+          "L*",
+          "F",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "CE-623",
+          "CE-627",
+          "",
+          "G",
+          "",
+          "CE-624",
+          "",
+          "X",
+          "CE-622",
+          "CE-621",
+          "CE-621",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-627",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "CE-622",
+          "L*",
+          "CE-621",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Hydraulics and Water Resources Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-610: Laboratory Hydraulics Engineering-2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-611: Advanced Fluid Mechanics",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "C1"
+        },
+        {
+          "subject": "CE-612: Unsteady Flow in Hydraulic Engineering",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "C1"
+        },
+        {
+          "subject": "CE-613: Water Resources Development and Management",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "C1"
+        },
+        {
+          "subject": "CE-616: River Engineering and Flood Control",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "C",
+          "room": "C1"
+        },
+        {
+          "subject": "CE-618: Computational Techniques in Water Resources Engg",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "C1"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-616",
+          "A",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-611",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-618",
+          "CE-616",
+          "",
+          "CE-612",
+          "",
+          "CE-613",
+          "L*",
+          "CE-611",
+          "CE-610",
+          "CE-610",
+          "CE-610"
+        ],
+        "WED": [
+          "A",
+          "CE-618",
+          "CE-616",
+          "",
+          "CE-612",
+          "",
+          "CE-613",
+          "L*",
+          "CE-611",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "CE-612",
+          "CE-618",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-613",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-618",
+          "CE-616",
+          "",
+          "CE-612",
+          "",
+          "CE-613",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Structural Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-630: Laboratory Structural Engineering-2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-631: Finite Element Methods",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "C",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-632: Theory of Plates and Shells",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-635: Mechanics of Composite Materials",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-638: Advanced Aseismic Design of Structures",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-639: Design of Bridges",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "F2"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-631",
+          "A",
+          "",
+          "CE-635",
+          "",
+          "CE-632",
+          "",
+          "X",
+          "CE-638",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-639",
+          "CE-631",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "CE-638",
+          "CE-630",
+          "CE-630",
+          "CE-630"
+        ],
+        "WED": [
+          "A",
+          "CE-639",
+          "CE-631",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "CE-638",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "D",
+          "CE-639",
+          "",
+          "CE-635",
+          "",
+          "CE-632",
+          "",
+          "X",
+          "E",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-639",
+          "CE-631",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Transportation Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-650: Laboratory Transportation Engineering-2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-651: Analysis and Design of Pavements",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "F1"
+        },
+        {
+          "subject": "CE-652: Urban Transportation Systems Planning",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "F1"
+        },
+        {
+          "subject": "CE-653: Highway Construction Practice",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "C",
+          "room": "F1"
+        },
+        {
+          "subject": "CE-654: Multimodal and Freight Transportation System",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "F1"
+        },
+        {
+          "subject": "CE-655: Traffic Engineering, Safety and Management",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "G3"
+        },
+        {
+          "subject": "CE-657: Transport Economics",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "F1"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "CE-653",
+          "A",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-652",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-657",
+          "CE-653",
+          "",
+          "CE-651",
+          "",
+          "CE-654",
+          "L*",
+          "CE-652",
+          "CE-650",
+          "CE-650",
+          "CE-650"
+        ],
+        "WED": [
+          "A",
+          "CE-657",
+          "CE-653",
+          "",
+          "CE-651",
+          "",
+          "CE-654",
+          "L*",
+          "CE-652",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "CE-651",
+          "CE-657",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-654",
+          "CE-655",
+          "CE-655",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-657",
+          "CE-653",
+          "",
+          "CE-651",
+          "",
+          "CE-654",
+          "L*",
+          "CE-655",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Engineering Geosciences) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-670: Laboratory Geosciences Engineering - 2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-671: Engineering Hydrogeomorphology",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "C3"
+        },
+        {
+          "subject": "CE-672: Petrology and Petrography",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "C3"
+        },
+        {
+          "subject": "CE-623: Rock Mechanics",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-646: Environmental Impact Assessment and Auditing",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "C2"
+        },
+        {
+          "subject": "CE-673: Environmental Geology",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "C3"
+        },
+        {
+          "subject": "CE-678: Remote Sensing and GIS for Geological Engineering",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "C3"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "CE-678",
+          "",
+          "X",
+          "CE-673",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "CE-672",
+          "L*",
+          "CE-673",
+          "CE-670",
+          "CE-670",
+          "CE-670"
+        ],
+        "WED": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "CE-672",
+          "L*",
+          "CE-673",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "CE-623",
+          "CE-646",
+          "",
+          "G",
+          "",
+          "CE-678",
+          "",
+          "X",
+          "CE-672",
+          "CE-671",
+          "CE-671",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "CE-672",
+          "L*",
+          "CE-671",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Geoinformatics Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-595: Thesis",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-8",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-660: Laboratory Geoinformatics Engineering - 2",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "0-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-661: Digital Image Processing",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "F1"
+        },
+        {
+          "subject": "CE-662: Principles of Surveying and Photogrammetry",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "G1"
+        },
+        {
+          "subject": "CE-646: Environmental Impact Assessment and Auditing",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "C2"
+        },
+        {
+          "subject": "CE-666: Geoinformatics Applications",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "F",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-678: Remote Sensing and GIS for Geological Engineering.",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "C3"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "CE-678",
+          "",
+          "X",
+          "CE-666",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "CE-662",
+          "",
+          "E",
+          "L*",
+          "CE-666",
+          "CE-660",
+          "CE-660",
+          "CE-660"
+        ],
+        "WED": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "CE-662",
+          "",
+          "E",
+          "L*",
+          "CE-666",
+          "CE-595",
+          "CE-595",
+          "CE-595"
+        ],
+        "THU": [
+          "CE-662",
+          "CE-646",
+          "",
+          "G",
+          "",
+          "CE-678",
+          "",
+          "X",
+          "E",
+          "CE-661",
+          "CE-661",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "CE-662",
+          "",
+          "E",
+          "L*",
+          "CE-661",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 2-Year M.Tech (Environmental Engineering) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Geotechnical Engineering) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Hydraulics and Water Resources Engineering) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Structural Engineering) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Transportation Engineering) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Engineering Geosciences) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Geoinformatics Engineering) IV-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-696: Thesis",
+          "type": "C",
+          "credits": "55.00",
+          "ltp": "0-0-55",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2019-20 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2019-20 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2020-21 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2020-21 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2021-22 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2021-22 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2022-23 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2022-23 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2023-24 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2023-24 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2024-25 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2024-25 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- Ph.D. Admitted in 2025-26 ODD SEM": {
+      "subjects": [],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-638",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "B",
+          "C",
+          "",
+          "D",
+          "",
+          "CE-654",
+          "L*",
+          "CE-638",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "A",
+          "B",
+          "C",
+          "",
+          "D",
+          "",
+          "CE-654",
+          "L*",
+          "CE-638",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "D",
+          "B",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "CE-654",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "B",
+          "C",
+          "",
+          "D",
+          "",
+          "CE-654",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- Ph.D. Admitted in 2025-26 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Tunneling and Underground Space Engineering) II-Semester": {
+      "subjects": [
+        {
+          "subject": "CE-623: Rock Mechanics",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "D",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-680: BIM Modeling of Underground Structures",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-521: Underground Space Technology",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LR1"
+        },
+        {
+          "subject": "CE-632: Theory of Plates and Shells",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "H",
+          "room": "F2"
+        },
+        {
+          "subject": "CE-681: Advanced Courses on TBM",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-682: SHE Practices in Underground Space Construction",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-683: Safety and Disaster Management in Tunneling",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-685: Construction Project Management",
+          "type": "DE",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "CE-632",
+          "",
+          "X",
+          "F",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "B",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "E",
+          "L*",
+          "F",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "A",
+          "B",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "E",
+          "L*",
+          "F",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "CE-623",
+          "B",
+          "",
+          "G",
+          "",
+          "CE-632",
+          "",
+          "X",
+          "E",
+          "MN-521",
+          "MN-521",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "B",
+          "C",
+          "",
+          "CE-623",
+          "",
+          "E",
+          "L*",
+          "MN-521",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "CE- 4-Year B.Tech. X-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 4-Year B.Tech. XII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 5-Year IDD XII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 5-Year IDD XIV-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Environmental Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Geotechnical Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Hydraulics and Water Resources Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Structural Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Transportation Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Engineering Geosciences) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Tunneling and Underground Space Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Geoinformatics Engineering) VI-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Environmental Engineering) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Geotechnical Engineering) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Hydraulics and Water Resources Engineering) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Structural Engineering) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Transportation Engineering) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Engineering Geosciences) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "CE- 2-Year M.Tech (Geoinformatics Engineering) VIII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    }
+  }
+}

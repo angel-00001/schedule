@@ -1,0 +1,1071 @@
+{
+  "Architecture, Planning and Design": {
+    "AR- 5-Year B.Arch. II-Semester": {
+      "subjects": [
+        {
+          "subject": "AR-106: Architectural Graphics - II",
+          "type": "C",
+          "credits": "2.50",
+          "ltp": "1-0-3",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-108: Creative Workshop",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "1-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-109: Introduction to Environmental Studies",
+          "type": "C",
+          "credits": "1.50",
+          "ltp": "1-0-1",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-112: Architectural Design – II",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "1-1-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-114: Building Materials & Construction - II",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "1-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-205: History of Architecture-I",
+          "type": "C",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CSO-101: Computer Programming",
+          "type": "C",
+          "credits": "5.00",
+          "ltp": "3-1-2",
+          "slot": "D",
+          "room": "LT1.1A"
+        },
+        {
+          "subject": "HLM-141: Philosophy",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.2A"
+        },
+        {
+          "subject": "HLM-151: Development of Societies",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.1C"
+        },
+        {
+          "subject": "HLM-152: History and Civilization",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.1A, LT1.1B"
+        },
+        {
+          "subject": "HLM-153: Education and Self",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.2B, LT3.3A"
+        },
+        {
+          "subject": "HLM-311: Introduction to Elements of Literature",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.3A"
+        },
+        {
+          "subject": "HLM-331: Language and Communication",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT1.3B"
+        },
+        {
+          "subject": "HLM-342: Formal Logic",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.1A"
+        },
+        {
+          "subject": "HLM-371: Introduction to Environmental Studies",
+          "type": "HU",
+          "credits": "3.00",
+          "ltp": "3-0-0",
+          "slot": "I",
+          "room": "LT3.1B"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "AR-109",
+          "AR-108",
+          "",
+          "AR-112",
+          "",
+          "AR-114",
+          "",
+          "X",
+          "F",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "AR-108",
+          "AR-106",
+          "AR-109",
+          "",
+          "CSO-101",
+          "",
+          "AR-205",
+          "L*",
+          "F",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "AR-108",
+          "AR-106",
+          "AR-109",
+          "",
+          "CSO-101",
+          "",
+          "AR-205",
+          "L*",
+          "F",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "CSO-101",
+          "AR-106",
+          "",
+          "AR-112",
+          "",
+          "AR-114",
+          "",
+          "X",
+          "AR-205",
+          "HLM-141, HLM-151, HLM-152, HLM-153, HLM-311, HLM-331, HLM-342, HLM-371",
+          "HLM-141, HLM-151, HLM-152, HLM-153, HLM-311, HLM-331, HLM-342, HLM-371",
+          "O*"
+        ],
+        "FRI": [
+          "AR-108",
+          "AR-106",
+          "AR-109",
+          "",
+          "CSO-101",
+          "",
+          "AR-205",
+          "L*",
+          "HLM-141, HLM-151, HLM-152, HLM-153, HLM-311, HLM-331, HLM-342, HLM-371",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "AR- 5-Year B.Arch. IV-Semester": {
+      "subjects": [
+        {
+          "subject": "AR-202: Architectural Design-III",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "1-0-6",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-204: Building Construction - III",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "1-1-4",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-206: History of Architecture - II",
+          "type": "C",
+          "credits": "11.00",
+          "ltp": "3-1-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-208: Environmental Science-II",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-210: Building Codes and Regulations",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-212: Modern World Architecture",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-231: Structural Mechanics I",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "D",
+          "room": "G3"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "AR-208",
+          "AR-202",
+          "",
+          "AR-206",
+          "",
+          "AR-204",
+          "",
+          "X",
+          "F",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "AR-202",
+          "AR-210",
+          "AR-208",
+          "",
+          "CE-231",
+          "",
+          "AR-212",
+          "L*",
+          "F",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "AR-202",
+          "AR-210",
+          "AR-208",
+          "",
+          "CE-231",
+          "",
+          "AR-212",
+          "L*",
+          "F",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "CE-231",
+          "AR-210",
+          "",
+          "AR-206",
+          "",
+          "AR-204",
+          "",
+          "X",
+          "AR-212",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "AR-202",
+          "AR-210",
+          "AR-208",
+          "",
+          "CE-231",
+          "",
+          "AR-212",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "AR- 5-Year B.Arch. VI-Semester": {
+      "subjects": [
+        {
+          "subject": "AR-211: Quantity, Pricing and Cost Estimate",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-302: Architectural Design-V",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "1-0-6",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-304: Building Construction-V",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "1-1-4",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-308: Building Science and Services-II",
+          "type": "C",
+          "credits": "8.00",
+          "ltp": "2-1-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CE-334: Design of Steel Structures",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "B",
+          "room": "G2"
+        },
+        {
+          "subject": "CE-401: Construction Economics & Management",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "A",
+          "room": "G1"
+        },
+        {
+          "subject": "AR-322: Architectural Conservation",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.4B"
+        },
+        {
+          "subject": "AR-323: Low cost Building Materials and Techniques",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.4C"
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "AR-211",
+          "CE-401",
+          "",
+          "AR-304",
+          "",
+          "AR-308",
+          "",
+          "X",
+          "F",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "CE-401",
+          "CE-334",
+          "AR-211",
+          "",
+          "AR-302",
+          "",
+          "AR-322, AR-323",
+          "L*",
+          "F",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "CE-401",
+          "CE-334",
+          "AR-211",
+          "",
+          "AR-302",
+          "",
+          "AR-322, AR-323",
+          "L*",
+          "F",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "AR-302",
+          "CE-334",
+          "",
+          "AR-304",
+          "",
+          "AR-308",
+          "",
+          "X",
+          "AR-322, AR-323",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "CE-401",
+          "CE-334",
+          "AR-211",
+          "",
+          "AR-302",
+          "",
+          "AR-322, AR-323",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "AR- 5-Year B.Arch. VIII-Semester": {
+      "subjects": [
+        {
+          "subject": "AR-402: Office Administration",
+          "type": "C",
+          "credits": "2.00",
+          "ltp": "0-0-2",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-404: Site Visits and Field Observation",
+          "type": "C",
+          "credits": "5.00",
+          "ltp": "0-0-5",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-406: Interaction with Consultants",
+          "type": "C",
+          "credits": "5.00",
+          "ltp": "0-0-5",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-408: Presentations, Approval of Drawings",
+          "type": "C",
+          "credits": "7.00",
+          "ltp": "0-0-7",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-410: Working and Details Drawings",
+          "type": "C",
+          "credits": "7.00",
+          "ltp": "0-0-7",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {}
+    },
+    "AR- 5-Year B.Arch. X-Semester": {
+      "subjects": [
+        {
+          "subject": "AR-502: Project-II",
+          "type": "C",
+          "credits": "12.00",
+          "ltp": "2-0-12",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-504: Comprehensive Viva Voce",
+          "type": "C",
+          "credits": "4.00",
+          "ltp": "0-0-4",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-506: Professional Practice and Building Bye Laws",
+          "type": "C",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-521: Architectural Journalism",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "AR-522: Cinema and Architecture",
+          "type": "DE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "BC-333: Structural Biology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "D&V LT T3"
+        },
+        {
+          "subject": "BC-427: Textile Biotechnology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "institute LT 3"
+        },
+        {
+          "subject": "BM-312: Linear Control theory and its Application to Physiological System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "D&VT3"
+        },
+        {
+          "subject": "CE-415: River Engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G1"
+        },
+        {
+          "subject": "CE-444: Solid and Hazardous Waste management",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G3"
+        },
+        {
+          "subject": "CHE-352: Biochemical Engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-4, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHE-441: Safety and Hazard Analysis",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-3, Chemical Engg. & Tech."
+        },
+        {
+          "subject": "CHI-332: Waste Management Technology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G 13"
+        },
+        {
+          "subject": "CSE-352: Computer Vision",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT 2.21"
+        },
+        {
+          "subject": "CSO-432: Artificial Intelligence (AI) for Programmers",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "CY-524: Bioinorganic Chemistry",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "F9"
+        },
+        {
+          "subject": "EC-314: Telecommunication Networks",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EC-415: Stochastic Processes",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-345: Artificial Intelligence",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EE-349: Fundamentals of Power Transmission and Distribution System",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "EP-362: Microwave Remote Sensing",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "HID-334: Climate Change and Environment",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT1.3B"
+        },
+        {
+          "subject": "HPY-326: Entrepreneurship : Mindset, Behaviour and Action",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT1.3A"
+        },
+        {
+          "subject": "HSL-301: Understanding Political and Social Change in India",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.3C"
+        },
+        {
+          "subject": "MA-323: Fluid Dynamics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MA-341: Stochastic Process",
+          "type": "OE",
+          "credits": "11.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT 2.11"
+        },
+        {
+          "subject": "MCR-508: Diffusion and Sintering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "New Class Room, Department Building"
+        },
+        {
+          "subject": "MD-510: Artificial Intelligence in Medical Devices",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT3.3B"
+        },
+        {
+          "subject": "ME-421: Control system engineering",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "G7"
+        },
+        {
+          "subject": "ME-566: Integrated Product Design & Development",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "M2"
+        },
+        {
+          "subject": "MN-442: Principles of Mechanical Excavation in Rockmass",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MN-482: Environmental Management in coal preparation plant",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MS-431: Advanced Ceramics",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        },
+        {
+          "subject": "MT-314: Materials Processing Technologies",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "LT-2"
+        },
+        {
+          "subject": "MT-324: Electronic and Magnetic Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "G",
+          "room": "LT-2"
+        },
+        {
+          "subject": "PH-312: Hospital and Clinical Pharmacy",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "Department Conference Room"
+        },
+        {
+          "subject": "PH-323: Principles and Techniques in Molecular Biology",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "E",
+          "room": "Department Committee Room"
+        },
+        {
+          "subject": "PHY-321: Physics of Materials",
+          "type": "OE",
+          "credits": "9.00",
+          "ltp": "3-0-0",
+          "slot": "",
+          "room": ""
+        }
+      ],
+      "timetable": {
+        "MON": [
+          "AR-522",
+          "A",
+          "",
+          "MA-323, ME-566, MT-324",
+          "",
+          "AR-506",
+          "",
+          "X",
+          "AR-521",
+          "LAB-1",
+          "LAB-1",
+          "EE-349"
+        ],
+        "TUE": [
+          "A",
+          "B",
+          "AR-522",
+          "",
+          "D",
+          "",
+          "BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "AR-521",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "A",
+          "B",
+          "AR-522",
+          "",
+          "D",
+          "",
+          "BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "AR-521",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "D",
+          "B",
+          "",
+          "MA-323, ME-566, MT-324",
+          "",
+          "AR-506",
+          "",
+          "X",
+          "BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "AR-502",
+          "AR-502",
+          "EE-349"
+        ],
+        "FRI": [
+          "A",
+          "B",
+          "AR-522",
+          "",
+          "D",
+          "",
+          "BC-333, BC-427, BM-312, CE-415, CE-444, CHE-352, CHE-441, CHI-332, CSE-352, CSO-432, CY-524, EC-314, EC-415, EE-345, EP-362, HID-334, HPY-326, HSL-301, MA-341, MCR-508, MD-510, ME-421, MN-442, MN-482, MS-431, MT-314, PH-312, PH-323, PHY-321",
+          "L*",
+          "AR-502",
+          "LAB-4",
+          "LAB-4",
+          "EE-349"
+        ]
+      }
+    },
+    "AR- Ph.D. Admitted in 2023-24 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "AR- Ph.D. Admitted in 2023-24 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "AR- Ph.D. Admitted in 2024-25 ODD SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "AR- Ph.D. Admitted in 2024-25 EVEN SEM": {
+      "subjects": [],
+      "timetable": {
+        "MON": [
+          "AR-522",
+          "A",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "F",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "B",
+          "AR-522",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "F",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "A",
+          "B",
+          "AR-522",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "F",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "D",
+          "B",
+          "",
+          "G",
+          "",
+          "H",
+          "",
+          "X",
+          "E",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "B",
+          "AR-522",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "AR- Ph.D. Admitted in 2025-26 ODD SEM": {
+      "subjects": [],
+      "timetable": {
+        "MON": [
+          "C",
+          "A",
+          "",
+          "G",
+          "",
+          "AR-506",
+          "",
+          "X",
+          "AR-521",
+          "LAB-1",
+          "LAB-1",
+          "O*"
+        ],
+        "TUE": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "AR-521",
+          "LAB-2",
+          "LAB-2",
+          "LAB-2"
+        ],
+        "WED": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "AR-521",
+          "LAB-3",
+          "LAB-3",
+          "LAB-3"
+        ],
+        "THU": [
+          "D",
+          "CE-646",
+          "",
+          "G",
+          "",
+          "AR-506",
+          "",
+          "X",
+          "E",
+          "I",
+          "I",
+          "O*"
+        ],
+        "FRI": [
+          "A",
+          "CE-646",
+          "C",
+          "",
+          "D",
+          "",
+          "E",
+          "L*",
+          "I",
+          "LAB-4",
+          "LAB-4",
+          "O*"
+        ]
+      }
+    },
+    "AR- Ph.D. Admitted in 2025-26 EVEN SEM": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "AR- 5-Year B.Arch. XII-Semester": {
+      "subjects": [],
+      "timetable": {}
+    },
+    "AR- 5-Year B.Arch. XIV-Semester": {
+      "subjects": [],
+      "timetable": {}
+    }
+  }
+}
